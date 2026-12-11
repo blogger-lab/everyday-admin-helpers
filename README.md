@@ -33,3 +33,11 @@ I've written up specific problems and the resources that solved them.
 This is an independent bookmark list. The linked sites are third-party guides, not
 official government or Microsoft sources — always confirm official transactions through
 the relevant official channels.
+
+---
+
+<sub>Resource previews</sub>
+
+| Office | LTO (PH) | RDW (NL) | RegoCheck (NL) |
+|---|---|---|---|
+| ![Office](https://raw.githubusercontent.com/blogger-lab/everyday-admin-helpers/main/assets/office.png) | ![LTO](https://raw.githubusercontent.com/blogger-lab/everyday-admin-helpers/main/assets/lto.png) | ![RDW](https://raw.githubusercontent.com/blogger-lab/everyday-admin-helpers/main/assets/rdw.png) | ![Rego](https://raw.githubusercontent.com/blogger-lab/everyday-admin-helpers/main/assets/rego.png) |
